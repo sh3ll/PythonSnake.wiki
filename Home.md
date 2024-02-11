@@ -1,1 +1,2 @@
-Welcome to the PythonSnake wiki!
+* Python 3.12 - https://www.python.org/downloads
+* VSCode - https://code.visualstudio.com/download
